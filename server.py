@@ -21,6 +21,7 @@ authorizer = DummyAuthorizer()
 authorizer.add_user(**configs)
 # manipulador do FTP
 ftp_handler = FTPHandler
+ftp_handler.masquerade_address = '62.72.63.59'
 ftp_handler.passive_ports = range(60000, 65535)
 ftp_handler.authorizer = authorizer
 
